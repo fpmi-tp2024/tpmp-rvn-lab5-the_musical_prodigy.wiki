@@ -2,9 +2,9 @@ Welcome to the Musical Salon documentation! This repository contains detailed in
 
 Below are links to various sections of the documentation:
 
-[Glossary](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-the_musical_prodigy/wiki/Glossary)
-[Functional Requirements](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-the_musical_prodigy/wiki/Functional-Requirements)
-[Project Specification](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-the_musical_prodigy/wiki/Project-Specification)
-[Additional Specification](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-the_musical_prodigy/wiki/Additional-Specification)
-[Database Schema](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-the_musical_prodigy/wiki/Database-Schema)
-[Project Presentation](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-the_musical_prodigy/wiki/Project-Presentation)
+[Glossary](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-the_musical_prodigy/wiki/Glossary)  
+[Functional Requirements](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-the_musical_prodigy/wiki/Functional-Requirements)  
+[Project Specification](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-the_musical_prodigy/wiki/Project-Specification)  
+[Additional Specification](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-the_musical_prodigy/wiki/Additional-Specification)  
+[Database Schema](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-the_musical_prodigy/wiki/Database-Schema)  
+[Project Presentation](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-the_musical_prodigy/wiki/Project-Presentation)  
