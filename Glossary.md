@@ -13,7 +13,9 @@
 | **Manufacturer**         | A company or individual responsible for manufacturing and distributing CDs.       |
 | **Record Label**     | A brand or trademark associated with the marketing of music recordings.        |
 | **Release Date**     | The date on which a music recording is officially made available to the public. |
+| **Revenue**          | The income generated from the sale of CDs.                                      |
 | **Sales Report**     | A report detailing the number and value of CDs sold over a period.             |
 | **Track**            | An individual song or piece of music on a CD.                                   |
 | **Transaction**      | An operation involving the receipt or sale of CDs.                             |
+| **Store Administrator** | An individual responsible for overseeing the operations and management of the store. |
 
