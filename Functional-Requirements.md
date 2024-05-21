@@ -14,7 +14,7 @@
 - Actor: Store Administrator
 - Description: The store administrator queries the quantity and cost of CDs sold within a specified period. 
 - Preconditions: The administrator is logged into the system. 
-- Postconditions: The sales data is displayed.
+- Postconditions: The quantity and cost of CDs sold is displayed.
 3. Query the most popular CD information  
 - Actor: Store Administrator or a cutomer
 - Description: The store administrator or a customer queries the most popular CD information. 
@@ -35,9 +35,9 @@
 - Description: The store administratoradds a new CD to the inventory. 
 - Preconditions: The administrator is logged into the system and has the necessary CD details. 
 - Postconditions: The new CD is added to the inventory.  
-7. Get CD sales
+7. Get CD sales report
 - Actor: Store Administrator or a cutomer
-- Description: The store administrator or a customer queries the sales information by the CD's code number and time period. 
+- Description: The store administrator or a customer queries the sales report by the CD's code number and time period. 
 - Preconditions: The administrator/customer is logged into the system. 
-- Postconditions: The CD's sales information is displayed.
+- Postconditions: The CD's sales report is displayed.
 
