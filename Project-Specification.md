@@ -1,7 +1,7 @@
 ### Classes diagram  
 #### Model
 ![Model](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-the_musical_prodigy/assets/144488732/b1c3a5b3-7a8b-4c0f-a667-04d9632997b1)
-### View-Controller
+#### View-Controller
 ![View_Controller](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-the_musical_prodigy/assets/144488732/2c06a551-15e5-4754-ad13-5875648daacf)
 
 
