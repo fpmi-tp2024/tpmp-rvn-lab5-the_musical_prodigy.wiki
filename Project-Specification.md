@@ -9,6 +9,8 @@
 ![activity drawio](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-the_musical_prodigy/assets/144488732/196ef59c-b8c8-49cb-b04c-1646e78363b0)
 
 ### Sequence diagram  
+![Sequence](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-the_musical_prodigy/assets/144488732/bc536572-3eb1-4ec2-b275-27d210ed57b8)
+
 
 ### Components diagram  
 ![Components](https://github.com/fpmi-tp2024/tpmp-rvn-lab5-the_musical_prodigy/assets/144488732/b7860d2e-050c-490f-bc5f-a74ee1a007f4)
